@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Pembelajaran</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div id="main-page">
+        <h1>Selamat Datang</h1>
+        <button onclick="showSection('mengenal-page')">Mengenal</button>
+        <button onclick="showSection('menulis-page')">Menulis</button>
+        <button onclick="showSection('quiz-page')">Quiz</button>
+    </div>
+
+    <div id="mengenal-page" class="hidden">
+        <h1>Mengenal</h1>
+        <div class="image-grid">
+            <div class="satu">
+                <img src="IMAGE2/JIM.jpeg" alt="ja" onclick="playSound('sound/jim.mp4')">
+                <img src="IMAGE2/SA.jpg" alt="sa" onclick="playSound('sound/sa.mp4')">
+                <img src="IMAGE2/TAA.jpg" alt="ta" onclick="playSound('sound/ta.mp4')">
+                <img src="IMAGE2/BA.jpeg"alt="ba"onclick="playSound('sound/ba.mp4')">
+                <img src="IMAGE2/ALIF.jpg" alt="alif" onclick="playSound('sound/alip.mp4')">                
+            </div>
+            <div class="dua">
+                <img src="IMAGE2/ROO.jpeg" alt="ROO" onclick="playSound('sound/ro.mp4')">
+                <img src="IMAGE2/DZAL.jpeg" alt="DZAL" onclick="playSound('sound/dzal.mp4')">
+                <img src="IMAGE2/DAL.jpeg" alt="DAL" onclick="playSound('sound/dal.mp4')">
+                <img src="IMAGE2/KHO.jpg"alt="DA"onclick="playSound('sound/kho.mp4')">
+                <img src="IMAGE2/HA.jpg" alt="HA" onclick="playSound('sound/ha.mp4')">                
+            </div>
+            <div class="tiga">
+                <img src="IMAGE2/DOT.jpeg" alt="DOT" onclick="playSound('sound/dhot.mp4')">
+                <img src="IMAGE2/SOT.jpeg" alt="SOT" onclick="playSound('sound/shod.mp4')">
+                <img src="IMAGE2/SHIN.jpeg" alt="SHIN" onclick="playSound('sound/shin.mp4')">
+                <img src="IMAGE2/SIN.jpg"alt="SIN"onclick="playSound('sound/sin.mp4')">
+                <img src="IMAGE2/ZAI.jpg" alt="ZAI" onclick="playSound('sound/zai.mp4')">                
+            </div>
+            <div class="empat">
+                <img src="IMAGE2/FA.jpg" alt="ja" onclick="playSound('sound/fa.mp4')">
+                <img src="IMAGE2/GHOIN.jpg" alt="sa" onclick="playSound('sound/ghoin.mp4')">
+                <img src="IMAGE2/AIN.jpeg" alt="ta" onclick="playSound('sound/ain.mp4')">
+                <img src="IMAGE2/Z0.jpeg"alt="ba"onclick="playSound('sound/zo.mp4')">
+                <img src="IMAGE2/TO.jpeg" alt="alif" onclick="playSound('sound/to.mp4')">                
+            </div>
+            <div class="lima">
+                <img src="IMAGE2/NUN.jpeg" alt="ja" onclick="playSound('sound/nun.mp4')">
+                <img src="IMAGE2/MIM.jpg" alt="sa" onclick="playSound('sound/mim.mp4')">
+                <img src="IMAGE2/LAM.jpg" alt="ta" onclick="playSound('sound/lam.mp4')">
+                <img src="IMAGE2/KAF.jpg"alt="ba"onclick="playSound('sound/kaf.mp4')">
+                <img src="IMAGE2/KOF.jpeg" alt="alif" onclick="playSound('sound/kof.mp4')">                
+            </div>
+            <div class="enam">
+                <img src="IMAGE2/YA.jpg" alt="ja" onclick="playSound('sound/ya.mp4')">
+                <img src="IMAGE2/HAMZAH.jpg" alt="sa" onclick="playSound('sound/hamzah.mp4')">
+                <img src="IMAGE2/HAH.jpg" alt="ta" onclick="playSound('sound/hah.mp4')">
+                <img src="IMAGE2/WAW.jpg"alt="ba"onclick="playSound('sound/waw.mp4')">               
+            </div>
+            </div>
+        <button onclick="showSection('main-page')">Kembali</button>
+    </div>
+
+    <div id="menulis-page" class="hidden">
+        <h1>Menulis</h1>
+        <div class="image-grid">
+            <div class="satu">
+                <img src="image/ja.jpg" alt="ja" onclick="drawOnImage('ja')">
+                <img src="image/sa.jpg" alt="sa" onclick="drawOnImage('sa')">
+                <img src="image/taa.jpg" alt="ta" onclick="drawOnImage('ta')">
+                <img src="image/baa.jpg" alt="ba" onclick="drawOnImage('ba')">
+                <img src="image/alif.jpg" alt="alif" onclick="drawOnImage('alif')">
+            </div>
+            <div class="dua">
+                <img src="image/ro.jpg" alt="ro" onclick="drawOnImage('ro')">
+                <img src="image/dza.jpg" alt="dza" onclick="drawOnImage('dza')">
+                <img src="image/dal.jpg" alt="dal" onclick="drawOnImage('dal')">
+                <img src="image/kho.jpg" alt="kho" onclick="drawOnImage('kho')">
+                <img src="image/kha.jpg" alt="kha" onclick="drawOnImage('kha')">
+            </div>
+            <div class="tiga">
+                <img src="image/dhadz.jpg" alt="dhadz" onclick="drawOnImage('dhadz')">
+                <img src="image/shod.jpg" alt="shod" onclick="drawOnImage('shod')">
+                <img src="image/syin.jpg" alt="syin" onclick="drawOnImage('syin')">
+                <img src="image/sin.jpg" alt="sin" onclick="drawOnImage('sin')">
+                <img src="image/za.jpg" alt="za" onclick="drawOnImage('za')">
+            </div>
+            <div class="empat">
+                <img src="image/fa.jpg" alt="fa" onclick="drawOnImage('fa')">
+                <img src="image/ghin.jpg" alt="ghin" onclick="drawOnImage('ghin')">
+                <img src="image/ain.jpg" alt="ain" onclick="drawOnImage('ain')">
+                <img src="image/dho.jpg" alt="dho" onclick="drawOnImage('dho')">
+                <img src="image/tho.jpg" alt="tho" onclick="drawOnImage('tho')">
+            </div>
+            <div class="lima">
+                <img src="image/nun.jpg" alt="nun" onclick="drawOnImage('nun')">
+                <img src="image/mim.jpg" alt="mim" onclick="drawOnImage('mim')">
+                <img src="image/lam.jpg" alt="lam" onclick="drawOnImage('lam')">
+                <img src="image/khaf.jpg" alt="khaf" onclick="drawOnImage('khaf')">
+                <img src="image/qof.jpg" alt="qof" onclick="drawOnImage('qof')">
+            </div>
+            <div class="enam">
+                <img src="image/ya.jpg" alt="ya" onclick="drawOnImage('ya')">
+                <img src="image/hamzah.jpg" alt="hamzah" onclick="drawOnImage('hamzah')">
+                <img src="image/hah.jpg" alt="hah" onclick="drawOnImage('hah')">
+                <img src="image/waw.jpg" alt="waw" onclick="drawOnImage('waw')">
+            </div>
+        </div>
+        <button onclick="showSection('main-page')">Kembali</button>
+    </div>
+
+    <div id="drawing-page" class="hidden">
+        <h1>Menggambar</h1>
+        <div id="drawing-controls">
+            <button onclick="setColor('black')" style="background-color: black;">Hitam</button>
+            <button onclick="setColor('red')" style="background-color: red;">Merah</button>
+            <button onclick="setColor('green')" style="background-color: green;">Hijau</button>
+            <button onclick="setColor('blue')" style="background-color: blue;">Biru</button>
+        </div>
+        <div id="drawing-container">
+            <canvas id="drawing-canvas"></canvas>
+        </div>
+        <button onclick="showSection('menulis-page')">Kembali</button>
+    </div>
+
+    <div id="quiz-page" class="hidden">
+        <h1>Quiz</h1>
+        <img id="quiz-image" src="" alt="Gambar Quiz">
+        
+        <form id="quiz-form" onsubmit="checkAnswer(event)" onclick="checkAnswer(event)">
+            <div id="quiz-options"></div>
+        </form>
+        <div id="quiz-result"></div>
+        <button id="next-question" class="hidden" onclick="randomizeQuiz()">Next Question</button>
+        <button onclick="showSection('main-page')">Kembali</button>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>

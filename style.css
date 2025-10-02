@@ -1,0 +1,146 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #222caf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+h1 {
+    color: #4CAF50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+button {
+    display: block;
+    width: 200px;
+    margin: 10px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.hidden {
+    display: none;
+}
+
+#main-page{
+    text-align: center;
+    padding: 20px;
+    background-color: #dddada;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    width: 300px;
+}
+
+#mengenal-page{
+    margin-top: 70px;
+    text-align: center;
+    padding: 20px;
+    background-color: #745c5c;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    width: 700px;
+}
+
+#menulis-page{
+    margin-top: 70px;
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    width: 700px; 
+}
+
+#drawing-page, #quiz-page {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.image-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.image-grid img {
+    max-width: 100px;
+    height: auto;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.3s;
+}
+
+.image-grid img:hover {
+    transform: scale(1.1);
+}
+
+#drawing-controls {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+#drawing-controls button {
+    margin: 0 5px;
+}
+
+#drawing-container {
+    position: relative;
+}
+
+#drawing-canvas {
+    border: 2px solid #4CAF50;
+    background-size: cover;
+    border-radius: 10px;
+    cursor: crosshair;
+    width: 80%;
+    height: 400px;
+    margin: 0 auto;
+}
+
+#quiz-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#quiz-options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#quiz-options label {
+    margin-bottom: 10px;
+}
+
+#quiz-result {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+#next-question {
+    margin-top: 20px;
+}
